@@ -1,1 +1,1 @@
-Welcome to the MoulinetteBackend wiki!
+Database Structure: ![Moulinette DB diagram.](https://raw.githubusercontent.com/wiki/molguin92/MoulinetteBackend/relationships.real.large.png)
