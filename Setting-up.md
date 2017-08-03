@@ -71,4 +71,10 @@ point to the previously created database):
     (virtualenv) gunicorn moulinette:app
     ```
     
+3. For deployment on buho, use a terminal multiplexer such as screen along with gunicorn. buho has an Apache server pointing http://buho.dcc.uchile.cl/moulinette to 0.0.0.0:5000 so the backend must run on that port:
+
+    ```bash
+    (virtualenv) screen -d -m gunicorn -w 4 -b 0.0.0.0:5000 moulinette:app
+    ```
+
 
