@@ -1,14 +1,14 @@
-#Moulinette backend service.
+# Moulinette backend service.
 
-##Deployment instructions:
+## Deployment instructions:
 
-###Required software:
+### Required software:
 1. Python 3.5+
 2. Virtualenv
 3. PostgreSQL/MySQL
 4. (Optional) Autoenv
 
-###Preparing the environment:
+### Preparing the environment:
 1. Create a virtual python environment in the root folder and activate it:
     
     ```bash
@@ -42,8 +42,10 @@ point to the previously created database):
     source .env
     ```
     
-**WARNING: DON'T VERSION THE .env FILE**
-That is, don't push new versions of it on git. ONLY EDIT IT LOCALLY ON THE SERVER, otherwise the password to the database will be public for everyone to see.
+    **WARNING: DON'T VERSION THE .env FILE**
+
+    That is, don't push new versions of it on git. ONLY EDIT IT LOCALLY ON THE SERVER, otherwise the password to the 
+    database will be public for everyone to see.
 
 5. Create the database scheme:
     
